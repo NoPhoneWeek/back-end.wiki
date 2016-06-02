@@ -1,5 +1,3 @@
-# Architecture explained!
-
 ![](http://i.imgur.com/Yhtukul.png)
 
 The system is designed in a way that allows the system to scale horizontally to a theoretical infinite amount because if this project does take off in the way in which I believe it will, we do **not** want to damage the user experience because of server overloads.
